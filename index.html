@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>My Awesome Image Gallery</h1>
+        <p>Explore a collection of beautiful images.</p>
+    </header>
+
+    <div class="filters">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="nature">Nature</button>
+        <button class="filter-btn" data-category="city">City</button>
+        <button class="filter-btn" data-category="abstract">Abstract</button>
+    </div>
+
+    <main class="gallery-container">
+        <div class="gallery-item nature">
+            <img src="https://picsum.photos/id/1015/400/300" alt="Lake with mountains">
+            <div class="overlay">
+                <p>Nature Scene</p>
+            </div>
+        </div>
+        <div class="gallery-item city">
+            <img src="https://picsum.photos/id/237/400/300" alt="Dog looking at camera">
+            <div class="overlay">
+                <p>City Life</p>
+            </div>
+        </div>
+        <div class="gallery-item abstract">
+            <img src="https://picsum.photos/id/1080/400/300" alt="Close up of fabric">
+            <div class="overlay">
+                <p>Abstract Art</p>
+            </div>
+        </div>
+        <div class="gallery-item nature">
+            <img src="https://picsum.photos/id/1018/400/300" alt="Mountain stream">
+            <div class="overlay">
+                <p>Forest Stream</p>
+            </div>
+        </div>
+        <div class="gallery-item city">
+            <img src="https://picsum.photos/id/1036/400/300" alt="Building exterior">
+            <div class="overlay">
+                <p>Urban Architecture</p>
+            </div>
+        </div>
+        <div class="gallery-item abstract">
+            <img src="https://picsum.photos/id/1043/400/300" alt="Colorful liquid swirl">
+            <div class="overlay">
+                <p>Vibrant Swirl</p>
+            </div>
+        </div>
+        <div class="gallery-item nature">
+            <img src="https://picsum.photos/id/106/400/300" alt="Autumn trees">
+            <div class="overlay">
+                <p>Autumn Woods</p>
+            </div>
+        </div>
+        <div class="gallery-item city">
+            <img src="https://picsum.photos/id/1051/400/300" alt="Skyscrapers at night">
+            <div class="overlay">
+                <p>Night Cityscape</p>
+            </div>
+        </div>
+        <div class="gallery-item abstract">
+            <img src="https://picsum.photos/id/1071/400/300" alt="Geometric patterns">
+            <div class="overlay">
+                <p>Geometric Abstraction</p>
+            </div>
+        </div>
+
+    </main>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close-btn">&times;</span>
+        <button class="lightbox-nav prev"><i class="fas fa-chevron-left"></i></button>
+        <img src="" alt="Full-size image" class="lightbox-img">
+        <button class="lightbox-nav next"><i class="fas fa-chevron-right"></i></button>
+        <div class="lightbox-caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
